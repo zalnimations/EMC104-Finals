@@ -132,6 +132,7 @@ GameObject:
   - component: {fileID: 33862284}
   - component: {fileID: 33862283}
   - component: {fileID: 33862282}
+  - component: {fileID: 33862286}
   m_Layer: 5
   m_Name: Zeus
   m_TagString: Untagged
@@ -196,7 +197,7 @@ MonoBehaviour:
     m_HighlightedColor: {r: 0.48, g: 0.64000005, b: 0.96, a: 1}
     m_PressedColor: {r: 0.1721698, g: 0.34711662, b: 0.6886792, a: 1}
     m_SelectedColor: {r: 0.47450984, g: 0.6392157, b: 0.9607844, a: 1}
-    m_DisabledColor: {r: 0.17254902, g: 0.34901962, b: 0.6901961, a: 0.5019608}
+    m_DisabledColor: {r: 1, g: 1, b: 1, a: 1}
     m_ColorMultiplier: 1
     m_FadeDuration: 0.1
   m_SpriteState:
@@ -214,7 +215,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 33862284}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 1898370106}
+        m_TargetAssemblyTypeName: LevelSelectNavigation, Assembly-CSharp
+        m_MethodName: StartPractice
+        m_Mode: 3
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 5
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &33862284
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -253,6 +266,18 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 33862280}
   m_CullTransparentMesh: 1
+--- !u!225 &33862286
+CanvasGroup:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 33862280}
+  m_Enabled: 1
+  m_Alpha: 1
+  m_Interactable: 1
+  m_BlocksRaycasts: 1
+  m_IgnoreParentGroups: 0
 --- !u!1 &273143353
 GameObject:
   m_ObjectHideFlags: 0
@@ -265,6 +290,7 @@ GameObject:
   - component: {fileID: 273143357}
   - component: {fileID: 273143356}
   - component: {fileID: 273143355}
+  - component: {fileID: 273143358}
   m_Layer: 5
   m_Name: Back Button
   m_TagString: Untagged
@@ -324,7 +350,7 @@ MonoBehaviour:
     m_HighlightedSprite: {fileID: -1668872882, guid: 474d25ef21197e4469d54999605ac73a, type: 3}
     m_PressedSprite: {fileID: -921907833, guid: 474d25ef21197e4469d54999605ac73a, type: 3}
     m_SelectedSprite: {fileID: -1668872882, guid: 474d25ef21197e4469d54999605ac73a, type: 3}
-    m_DisabledSprite: {fileID: -921907833, guid: 474d25ef21197e4469d54999605ac73a, type: 3}
+    m_DisabledSprite: {fileID: -4071057235554679453, guid: 474d25ef21197e4469d54999605ac73a, type: 3}
   m_AnimationTriggers:
     m_NormalTrigger: Normal
     m_HighlightedTrigger: Highlighted
@@ -335,7 +361,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 273143356}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 1898370106}
+        m_TargetAssemblyTypeName: LevelSelectNavigation, Assembly-CSharp
+        m_MethodName: BackButton
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &273143356
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -374,6 +412,18 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 273143353}
   m_CullTransparentMesh: 1
+--- !u!225 &273143358
+CanvasGroup:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 273143353}
+  m_Enabled: 1
+  m_Alpha: 1
+  m_Interactable: 1
+  m_BlocksRaycasts: 1
+  m_IgnoreParentGroups: 0
 --- !u!1 &444399453
 GameObject:
   m_ObjectHideFlags: 0
@@ -387,6 +437,7 @@ GameObject:
   - component: {fileID: 444399456}
   - component: {fileID: 444399455}
   - component: {fileID: 444399458}
+  - component: {fileID: 444399459}
   m_Layer: 5
   m_Name: Apollo
   m_TagString: Untagged
@@ -438,7 +489,7 @@ MonoBehaviour:
     m_HighlightedColor: {r: 0.48, g: 0.64000005, b: 0.96, a: 1}
     m_PressedColor: {r: 0.1721698, g: 0.34711662, b: 0.6886792, a: 1}
     m_SelectedColor: {r: 0.47450984, g: 0.6392157, b: 0.9607844, a: 1}
-    m_DisabledColor: {r: 0.17254902, g: 0.34901962, b: 0.6901961, a: 0.5019608}
+    m_DisabledColor: {r: 1, g: 1, b: 1, a: 1}
     m_ColorMultiplier: 1
     m_FadeDuration: 0.1
   m_SpriteState:
@@ -456,7 +507,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 444399456}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 1898370106}
+        m_TargetAssemblyTypeName: LevelSelectNavigation, Assembly-CSharp
+        m_MethodName: StartPractice
+        m_Mode: 3
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 1
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &444399456
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -508,6 +571,18 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ClickableShape
   alphaThreshold: 0.1
+--- !u!225 &444399459
+CanvasGroup:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 444399453}
+  m_Enabled: 1
+  m_Alpha: 1
+  m_Interactable: 1
+  m_BlocksRaycasts: 1
+  m_IgnoreParentGroups: 0
 --- !u!1 &644582419
 GameObject:
   m_ObjectHideFlags: 0
@@ -521,6 +596,7 @@ GameObject:
   - component: {fileID: 644582423}
   - component: {fileID: 644582422}
   - component: {fileID: 644582421}
+  - component: {fileID: 644582425}
   m_Layer: 5
   m_Name: Aphrodite & Ares
   m_TagString: Untagged
@@ -585,7 +661,7 @@ MonoBehaviour:
     m_HighlightedColor: {r: 0.48, g: 0.64000005, b: 0.96, a: 1}
     m_PressedColor: {r: 0.1721698, g: 0.34711662, b: 0.6886792, a: 1}
     m_SelectedColor: {r: 0.47450984, g: 0.6392157, b: 0.9607844, a: 1}
-    m_DisabledColor: {r: 0.17254902, g: 0.34901962, b: 0.6901961, a: 0.5019608}
+    m_DisabledColor: {r: 1, g: 1, b: 1, a: 1}
     m_ColorMultiplier: 1
     m_FadeDuration: 0.1
   m_SpriteState:
@@ -603,7 +679,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 644582423}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 1898370106}
+        m_TargetAssemblyTypeName: LevelSelectNavigation, Assembly-CSharp
+        m_MethodName: StartPractice
+        m_Mode: 3
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 3
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &644582423
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -642,6 +730,18 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 644582419}
   m_CullTransparentMesh: 1
+--- !u!225 &644582425
+CanvasGroup:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 644582419}
+  m_Enabled: 1
+  m_Alpha: 1
+  m_Interactable: 1
+  m_BlocksRaycasts: 1
+  m_IgnoreParentGroups: 0
 --- !u!1 &664770873
 GameObject:
   m_ObjectHideFlags: 0
@@ -654,6 +754,7 @@ GameObject:
   - component: {fileID: 664770877}
   - component: {fileID: 664770876}
   - component: {fileID: 664770875}
+  - component: {fileID: 664770878}
   m_Layer: 5
   m_Name: Level Select
   m_TagString: Untagged
@@ -707,7 +808,7 @@ MonoBehaviour:
     m_HighlightedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
     m_PressedColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 1}
     m_SelectedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
-    m_DisabledColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 0.5019608}
+    m_DisabledColor: {r: 1, g: 1, b: 1, a: 1}
     m_ColorMultiplier: 1
     m_FadeDuration: 0.1
   m_SpriteState:
@@ -725,7 +826,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 664770876}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 1898370106}
+        m_TargetAssemblyTypeName: LevelSelectNavigation, Assembly-CSharp
+        m_MethodName: OpenGodSelection
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &664770876
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -764,6 +877,18 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 664770873}
   m_CullTransparentMesh: 1
+--- !u!225 &664770878
+CanvasGroup:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 664770873}
+  m_Enabled: 1
+  m_Alpha: 1
+  m_Interactable: 1
+  m_BlocksRaycasts: 1
+  m_IgnoreParentGroups: 0
 --- !u!1 &704431023
 GameObject:
   m_ObjectHideFlags: 0
@@ -1669,6 +1794,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1403879164}
+  - component: {fileID: 1403879165}
   m_Layer: 5
   m_Name: Mode Select
   m_TagString: Untagged
@@ -1696,6 +1822,18 @@ RectTransform:
   m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
+--- !u!225 &1403879165
+CanvasGroup:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1403879163}
+  m_Enabled: 1
+  m_Alpha: 1
+  m_Interactable: 1
+  m_BlocksRaycasts: 1
+  m_IgnoreParentGroups: 0
 --- !u!1 &1424837229
 GameObject:
   m_ObjectHideFlags: 0
@@ -1790,6 +1928,7 @@ RectTransform:
   m_LocalScale: {x: 0, y: 0, z: 0}
   m_ConstrainProportionsScale: 0
   m_Children:
+  - {fileID: 1898370105}
   - {fileID: 1753761165}
   - {fileID: 1403879164}
   - {fileID: 1623379737}
@@ -1854,6 +1993,7 @@ GameObject:
   - component: {fileID: 1495566760}
   - component: {fileID: 1495566759}
   - component: {fileID: 1495566758}
+  - component: {fileID: 1495566762}
   m_Layer: 5
   m_Name: Hera
   m_TagString: Untagged
@@ -1918,7 +2058,7 @@ MonoBehaviour:
     m_HighlightedColor: {r: 0.48, g: 0.64000005, b: 0.96, a: 1}
     m_PressedColor: {r: 0.1721698, g: 0.34711662, b: 0.6886792, a: 1}
     m_SelectedColor: {r: 0.47450984, g: 0.6392157, b: 0.9607844, a: 1}
-    m_DisabledColor: {r: 0.17254902, g: 0.34901962, b: 0.6901961, a: 0.5019608}
+    m_DisabledColor: {r: 1, g: 1, b: 1, a: 1}
     m_ColorMultiplier: 1
     m_FadeDuration: 0.1
   m_SpriteState:
@@ -1936,7 +2076,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 1495566760}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 1898370106}
+        m_TargetAssemblyTypeName: LevelSelectNavigation, Assembly-CSharp
+        m_MethodName: StartPractice
+        m_Mode: 3
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 4
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &1495566760
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1975,6 +2127,18 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1495566756}
   m_CullTransparentMesh: 1
+--- !u!225 &1495566762
+CanvasGroup:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1495566756}
+  m_Enabled: 1
+  m_Alpha: 1
+  m_Interactable: 1
+  m_BlocksRaycasts: 1
+  m_IgnoreParentGroups: 0
 --- !u!1 &1512253592
 GameObject:
   m_ObjectHideFlags: 0
@@ -1988,6 +2152,7 @@ GameObject:
   - component: {fileID: 1512253596}
   - component: {fileID: 1512253595}
   - component: {fileID: 1512253594}
+  - component: {fileID: 1512253598}
   m_Layer: 5
   m_Name: Hephaestus
   m_TagString: Untagged
@@ -2052,7 +2217,7 @@ MonoBehaviour:
     m_HighlightedColor: {r: 0.48, g: 0.64000005, b: 0.96, a: 1}
     m_PressedColor: {r: 0.1721698, g: 0.34711662, b: 0.6886792, a: 1}
     m_SelectedColor: {r: 0.47450984, g: 0.6392157, b: 0.9607844, a: 1}
-    m_DisabledColor: {r: 0.17254902, g: 0.34901962, b: 0.6901961, a: 0.5019608}
+    m_DisabledColor: {r: 1, g: 1, b: 1, a: 1}
     m_ColorMultiplier: 1
     m_FadeDuration: 0.1
   m_SpriteState:
@@ -2070,7 +2235,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 1512253596}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 1898370106}
+        m_TargetAssemblyTypeName: LevelSelectNavigation, Assembly-CSharp
+        m_MethodName: StartPractice
+        m_Mode: 3
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 2
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &1512253596
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2109,6 +2286,18 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1512253592}
   m_CullTransparentMesh: 1
+--- !u!225 &1512253598
+CanvasGroup:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1512253592}
+  m_Enabled: 1
+  m_Alpha: 1
+  m_Interactable: 1
+  m_BlocksRaycasts: 1
+  m_IgnoreParentGroups: 0
 --- !u!1 &1623379736
 GameObject:
   m_ObjectHideFlags: 0
@@ -2118,6 +2307,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1623379737}
+  - component: {fileID: 1623379738}
   m_Layer: 5
   m_Name: God Select
   m_TagString: Untagged
@@ -2146,6 +2336,18 @@ RectTransform:
   m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
+--- !u!225 &1623379738
+CanvasGroup:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1623379736}
+  m_Enabled: 1
+  m_Alpha: 1
+  m_Interactable: 1
+  m_BlocksRaycasts: 1
+  m_IgnoreParentGroups: 0
 --- !u!1 &1718963851
 GameObject:
   m_ObjectHideFlags: 0
@@ -2158,6 +2360,7 @@ GameObject:
   - component: {fileID: 1718963855}
   - component: {fileID: 1718963854}
   - component: {fileID: 1718963853}
+  - component: {fileID: 1718963856}
   m_Layer: 5
   m_Name: Gauntlet
   m_TagString: Untagged
@@ -2211,7 +2414,7 @@ MonoBehaviour:
     m_HighlightedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
     m_PressedColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 1}
     m_SelectedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
-    m_DisabledColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 0.5019608}
+    m_DisabledColor: {r: 1, g: 1, b: 1, a: 1}
     m_ColorMultiplier: 1
     m_FadeDuration: 0.1
   m_SpriteState:
@@ -2229,7 +2432,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 1718963854}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 1898370106}
+        m_TargetAssemblyTypeName: LevelSelectNavigation, Assembly-CSharp
+        m_MethodName: StartGauntlet
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 1
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &1718963854
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2268,6 +2483,18 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1718963851}
   m_CullTransparentMesh: 1
+--- !u!225 &1718963856
+CanvasGroup:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1718963851}
+  m_Enabled: 1
+  m_Alpha: 1
+  m_Interactable: 1
+  m_BlocksRaycasts: 1
+  m_IgnoreParentGroups: 0
 --- !u!1 &1738943490
 GameObject:
   m_ObjectHideFlags: 0
@@ -2480,6 +2707,66 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1753761164}
   m_CullTransparentMesh: 1
+--- !u!1 &1898370104
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1898370105}
+  - component: {fileID: 1898370106}
+  m_Layer: 5
+  m_Name: Tween Manager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &1898370105
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1898370104}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1424837233}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: 0, y: 0}
+  m_SizeDelta: {x: 100, y: 100}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &1898370106
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1898370104}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 66f1a6051aca2df45b3d158ca70ab4a5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LevelSelectNavigation
+  modeSelectGroup: {fileID: 1403879165}
+  godSelectGroup: {fileID: 1623379738}
+  backButton: {fileID: 273143358}
+  modeSelectContent:
+  - {fileID: 1718963856}
+  - {fileID: 664770878}
+  godSelectContent:
+  - {fileID: 444399459}
+  - {fileID: 1512253598}
+  - {fileID: 644582425}
+  - {fileID: 1495566762}
+  - {fileID: 33862286}
 --- !u!1 &2011637654
 GameObject:
   m_ObjectHideFlags: 0
