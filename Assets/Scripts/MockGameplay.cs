@@ -94,6 +94,12 @@ public class MockGameplay : MonoBehaviour
         currentTween.OnComplete(() => gameplayGroup.interactable = true);
         currentTween.OnKill(() => currentTween = null);
     }
+	
+	private void Start()
+	{
+		healthContainer.sprite = healthSprites[GameManager.health];
+		quickThoughtContainer.sprite = quickThoughtSprites[GameManager.quickThought];
+	}
 
     private void Update()
     {

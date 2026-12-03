@@ -178,4 +178,9 @@ public class MainMenuNavigation : MonoBehaviour
             content[i].alpha = 0f;
         }
     }
+	
+	public void QuitGame()
+	{
+		Application.Quit();
+	}
 }
